@@ -948,7 +948,7 @@ const PageCanvas = ({
 // MAIN APPLICATION
 // ==========================================
 const getModeFromPath = () => {
-  const path = window.location.pathname.replace(/\\/+$/, '') || '/';
+  const path = window.location.pathname.replace(/\/+$/, '') || '/';
   const routes = {
     '/customisable': 'customisable',
     '/autofit': 'autofit',
